@@ -19,7 +19,9 @@
   <body>
     <div class="box">
       1
-      <div id="dragme" draggable="true">Drag Me Please!</div>
+      <div id="dragme" ondragstart="makeOpaque()" draggable="true">
+        Drag Me Please!
+      </div>
     </div>
     <div class="box">2</div>
   </body>
